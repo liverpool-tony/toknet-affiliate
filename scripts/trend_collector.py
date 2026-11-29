@@ -508,6 +508,39 @@ def _strip_trailing_particle(word):
     return word
 
 
+# 文の断片とみなす語尾（2026-11-29: 「円で発売」型の対策）
+_FRAGMENT_SUFFIXES = (
+    'で発売', 'を発売', '発売', 'で登場', '登場', 'で開始', '開始',
+    'を発表', '発表', 'で提供', '提供', 'を実施', '実施', 'を予約', '予約',
+    'で販売', '販売', 'を公開', '公開',
+)
+# 文の断片とみなす語頭（数値の直後に来る単位。数値は除去されるため語頭に残る）
+_FRAGMENT_PREFIXES = ('円', '件', '人', '台', '個', '本', '回', '位', '割', '年', '月', '日')
+# 単位の直後に付く助詞（これが続く場合のみ断片と判定する。「人気」等の実語を守る）
+_FRAGMENT_PARTICLES = 'でをがはにと、'
+
+
+def _is_fragment(word):
+    """文の断片（数値+単位+動詞など）をタグ候補から除外する。
+
+    2026-11-29: トークナイザが数値を落とすため「6,980円で発売」が「円で発売」という
+    断片として抽出され、記事タグに混入する問題への対処。助詞除去(_strip_trailing_particle)
+    では取れない型を対象とする。
+    """
+    if not isinstance(word, str) or len(word) < 2:
+        return False
+    if (
+        word[0] in _FRAGMENT_PREFIXES
+        and len(word) >= 3
+        and word[1] in _FRAGMENT_PARTICLES
+    ):
+        return True
+    for suffix in _FRAGMENT_SUFFIXES:
+        if word.endswith(suffix) and len(word) > len(suffix):
+            return True
+    return False
+
+
 def analyze_posts(posts):
     """投稿からキーワード・URL・商品名を抽出"""
     all_text = []
@@ -538,7 +571,7 @@ def analyze_posts(posts):
 
     filtered_words = {
         w: c for w, c in word_counter.most_common(50)
-        if w not in STOP_WORDS and len(w) >= 2
+        if w not in STOP_WORDS and len(w) >= 2 and not _is_fragment(w)
     }
 
     return {
