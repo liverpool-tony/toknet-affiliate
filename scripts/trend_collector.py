@@ -109,6 +109,11 @@ EXCLUDE_PATTERNS = [
     r'^#groundstop$', r'^#technology$', r'^#tech$', r'^#news$', r'^#breaking$',
     r'^#ai$', r'^#it$', r'^#gadget$', r'^#gadgets$', r'^#review$', r'^#sale$',
     r'^#shutdown$', r'^#outage$', r'^#delay$', r'^#cancel(l)?ed$', r'^#update$',
+    # 除外: 文型ハッシュタグゲーム（2026-12-05: #遊んだゲームで年齢がバレる が
+    # PRODUCT_KEYWORDS 'ゲーム' に部分一致し score 40.6 で最高スコア候補になり
+    # 「SNSで話題の…徹底レビュー」という中身のない記事が生成される実例への対処。
+    # 文型タグは毎日変わるため、個別語ではなく文型で除外する）
+    r'^#遊んだ', r'^#.*で年齢がバレる', r'^#.*バレる$', r'^#.*がわかる$',
 ]
 
 # 商品・サービス関連キーワード
