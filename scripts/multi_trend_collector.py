@@ -389,8 +389,8 @@ def select_trend_topic(collected, used_cache=True, exclude_tags=None):
         'Algeria', 'Poland', 'Gaza', 'France', 'Germany', 'Brazil',
         'India', 'China', 'Korea', 'Russia', 'Mexico',
         # SNSプラットフォーム名
-        'Twitter', 'X', 'Instagram', 'Facebook', 'YouTube', 'TikTok',
-        'Netflix', 'Spotify', 'DisneyPlus', 'Hulu', 'SNS',
+        'Twitter', 'X', 'Instagram', 'Facebook', 'YouTube', 'youtube', 'TikTok',
+        'Netflix', 'netflix', 'Spotify', 'spotify', 'DisneyPlus', 'Hulu', 'SNS',
         'AppleMusic', 'applemusic', 'iTunes', 'AppleTV',
         # メディア名トークン（RSSタイトルのサイト名サフィックス「- PC Watch」由来の誤検出。
         # 2026-09-23: #Watch が最高スコア(140)で選ばれ、製品名なしの汎用記事になった）
