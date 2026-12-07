@@ -61,7 +61,7 @@ def main():
 
     print(f"  📦 Deploying {dist_dir}...")
     result = subprocess.run(
-        ["npx", "wrangler", "pages", "deploy", "dist", "--project-name=toknet-affiliate"],
+        ["npx", "wrangler", "pages", "deploy", "dist", "--project-name=toknet-affiliate", "--branch=main"],
         cwd=PROJECT_DIR,
         capture_output=True, text=True, timeout=180
     )
