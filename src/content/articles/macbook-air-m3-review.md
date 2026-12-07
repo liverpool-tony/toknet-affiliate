@@ -9,7 +9,7 @@ aiAssisted: true
 products:
   - name: "MacBook Air M3 15インチ"
     price: "164,800"
-    amazonUrl: "https://www.amazon.co.jp/dp/B0CX23V2ZK"
+    amazonUrl: "https://www.amazon.co.jp/dp/B0CX23V2ZK?tag=toknet-22"
     rating: 4.5
 ---
 
