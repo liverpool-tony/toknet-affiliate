@@ -3,9 +3,10 @@ interface Props {
   title?: string;
   description?: string;
   noindex?: boolean;
+  redirectUrl?: string;
 }
 
-const { title = 'AI共創レビュー研究所', description = 'AIと人間の共創による、透明性の高い商品レビュー・比較サイト', noindex = false } = Astro.props;
+const { title = 'AI共創レビュー研究所', description = 'AIと人間の共創による、透明性の高い商品レビュー・比較サイト', noindex = false, redirectUrl } = Astro.props;
 const year = new Date().getFullYear();
 
 const siteOrigin = Astro.site ?? new URL('https://toknet.info');
@@ -26,6 +27,7 @@ const canonicalURL = new URL(canonicalPath(Astro.url.pathname), siteOrigin).href
   <title>{title}</title>
   <link rel="canonical" href={canonicalURL} />
   {noindex && <meta name="robots" content="noindex, nofollow" />}
+  {redirectUrl && <meta http-equiv="refresh" content={`0;url=${redirectUrl}`} />}
 
   <!-- OGP -->
   <meta property="og:title" content={title} />

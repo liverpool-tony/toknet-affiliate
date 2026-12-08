@@ -128,7 +128,7 @@ const articleSchema = {
 };
 ---
 
-<ArticleLayout title={`${post.data.title} | AI共創レビュー研究所`} description={post.data.description} noindex={post.data.noindex || isRedirect}>
+<ArticleLayout title={`${post.data.title} | AI共創レビュー研究所`} description={post.data.description} noindex={post.data.noindex || isRedirect} redirectUrl={isRedirect ? post.data.redirectUrl : undefined}>
 
   <!-- 構造化データ -->
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
@@ -142,6 +142,14 @@ const articleSchema = {
     <a href={`/category/${post.data.category}/`}>{post.data.category}</a> &gt;
     <span>{post.data.title}</span>
   </nav>
+
+  <!-- 統合済みスタブの可視導線（301が効かないraw URL向け） -->
+  {isRedirect && post.data.redirectUrl && (
+    <div style="border: 1px solid var(--color-border); border-left: 4px solid var(--color-primary); border-radius: 8px; padding: 16px 20px; margin-bottom: 24px; background: var(--color-bg-secondary);">
+      <p style="font-size: 14px; margin-bottom: 8px;">この記事は新しい記事に統合されました。</p>
+      <a href={post.data.redirectUrl} style="font-size: 14px; font-weight: 600; color: var(--color-primary);">統合先の記事を読む →</a>
+    </div>
+  )}
 
   <!-- 記事先頭 -->
   <header style="margin-bottom: 32px;">
