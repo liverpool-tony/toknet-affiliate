@@ -2,6 +2,7 @@
 import ArticleLayout from '../../layouts/ArticleLayout.astro';
 import { getSortedPosts } from '../../content/utils';
 import type { CollectionEntry } from 'astro:content';
+import fs from 'node:fs';
 
 export async function getStaticPaths() {
   const posts = await getSortedPosts();
@@ -17,6 +18,12 @@ const { Content } = await post.render();
 const isRedirect = post.data.articleType === 'redirect';
 const product = post.data.products?.[0];
 const pageURL = new URL(`/articles/${post.slug}/`, 'https://toknet.info').href;
+
+// ── 記事固有OGP画像（ビルド時 prebuild が public/og/ に生成）────────────
+// 生成漏れ・生成失敗時は og-default.png にフォールバックする。
+const OGP_FILE_URL = new URL(`../../../public/og/${encodeURIComponent(post.slug)}.png`, import.meta.url);
+const ogImage = !isRedirect && fs.existsSync(OGP_FILE_URL) ? `/og/${post.slug}.png` : undefined;
+const ogImageURL = ogImage ? new URL(ogImage, 'https://toknet.info').href : 'https://toknet.info/og-default.png';
 
 // ── 構造化データ: Product（商品カードがある記事すべて）──────────────
 // rating が無くても Product + offers は出力可（レビュー評価は実データ時のみ）。
@@ -122,13 +129,13 @@ const articleSchema = {
     "logo": { "@type": "ImageObject", "url": "https://toknet.info/og-default.png", "width": 1200, "height": 630 },
     "description": "AIガジェット特化の比較・レビューサイト。公開データと定量分析に基づく中立的な製品評価。"
   },
-  "image": "https://toknet.info/og-default.png",
+  "image": ogImageURL,
   "datePublished": post.data.pubDate.toISOString(),
   ...(post.data.updatedDate && { "dateModified": post.data.updatedDate.toISOString() }),
 };
 ---
 
-<ArticleLayout title={`${post.data.title} | AI共創レビュー研究所`} description={post.data.description} noindex={post.data.noindex || isRedirect} redirectUrl={isRedirect ? post.data.redirectUrl : undefined}>
+<ArticleLayout title={`${post.data.title} | AI共創レビュー研究所`} description={post.data.description} noindex={post.data.noindex || isRedirect} redirectUrl={isRedirect ? post.data.redirectUrl : undefined} ogImage={ogImage}>
 
   <!-- 構造化データ -->
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />

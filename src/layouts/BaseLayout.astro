@@ -4,12 +4,14 @@ interface Props {
   description?: string;
   noindex?: boolean;
   redirectUrl?: string;
+  ogImage?: string;
 }
 
-const { title = 'AI共創レビュー研究所', description = 'AIと人間の共創による、透明性の高い商品レビュー・比較サイト', noindex = false, redirectUrl } = Astro.props;
+const { title = 'AI共創レビュー研究所', description = 'AIと人間の共創による、透明性の高い商品レビュー・比較サイト', noindex = false, redirectUrl, ogImage } = Astro.props;
 const year = new Date().getFullYear();
 
 const siteOrigin = Astro.site ?? new URL('https://toknet.info');
+const ogImageURL = new URL(ogImage || '/og-default.png', siteOrigin).href;
 function canonicalPath(pathname: string): string {
   if (pathname === '/') return '/';
   if (pathname.endsWith('/')) return pathname;
@@ -35,12 +37,16 @@ const canonicalURL = new URL(canonicalPath(Astro.url.pathname), siteOrigin).href
   <meta property="og:type" content="website" />
   <meta property="og:url" content={canonicalURL} />
   <meta property="og:site_name" content="AI共創レビュー研究所" />
-  <meta property="og:image" content={`${siteOrigin.origin}/og-default.png`} />
+  <meta property="og:image" content={ogImageURL} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={title} />
   
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImageURL} />
 
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZGT1S0ZHPR"></script>
