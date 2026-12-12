@@ -382,6 +382,10 @@ def select_trend_topic(collected, used_cache=True, exclude_tags=None):
         # 2026-10-01: PRODUCT_KEYWORDS の小文字 'github' がRSS候補を通過し #github 選定
         # （9/28恒久策調査で「サービス名=汎用語クラス」と確定。大小両ケース登録の9/24ルール適用）
         'github', 'GitHub', 'gitlab', 'GitLab',
+        # 2026-12-12: PRODUCT_KEYWORDS のみ登録（L64/L77）でRSS候補を通過し、
+        # #discord(1,117字)・#anker(1,540字) が根拠ゼロの汎用記事として生成された（同日noindex）。
+        # チャットサービス名/ブランド名は単体では商品レビューにならないため除外（大小両ケース）
+        'discord', 'Discord', 'anker', 'Anker',
         # その他
         'イベント', 'セミナー', 'カンファレンス', '展示会',
         '求人', '採用', '人事', '組織',
