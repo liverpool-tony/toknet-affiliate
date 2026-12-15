@@ -225,6 +225,7 @@ A: はい。操作がシンプル（電源ON→ボタンを押すだけ）で、
 - [スマートウォッチ 比較 2026｜Apple Watch vs Galaxy Watch vs Garmin](/articles/smartwatch-comparison-2026/)
 
 - [AI翻訳機 おすすめ 2026](/articles/ai-translator-comparison-2026/)
+- [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
 ## 💰 購入前にチェック
 
 > 最新価格・在庫状況をAmazonで確認しましょう。タイムセールやクーポンで通常より安く買える場合があります。

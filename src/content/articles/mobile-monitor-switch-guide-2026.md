@@ -225,6 +225,7 @@ A: 携帯性重視なら15.6インチ、据え置き重視なら17.3インチ。
 - [PLAUD NOTE Pro レビュー 2026｜会議の文字起こし精度を実測](/articles/plaud-note-pro-review-2026/)
 - [5万円以下 ノートパソコン おすすめ 2026｜学生・テレワーク向け](/articles/budget-pc-guide-2026/)
 - [AIグラス 比較 2026｜XREAL・Ray-Ban Meta・Even Realities 徹底レビュー](/articles/ai-glasses-comparison-2026/)
+- [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
 
 ## 💰 購入前にチェック
 

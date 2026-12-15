@@ -81,6 +81,7 @@ Nintendo Switch 2は、2026年に発売されたNintendoの次世代携帯型ゲ
 - [ThinkPad X1 Carbon Gen 12 レビュー：ビジネスノートの最高峰](/articles/thinkpad-x1-carbon-review/)
 - [MacBook Air M3 15インチ 徹底レビュー：性能・バッテリー・価格を徹底検証](/articles/macbook-air-m3-review/)
 - [MacBook Pro M4 14インチ 徹底レビュー：プロが選ぶ理由と性能検証](/articles/macbook-pro-m4-review/)
+- [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
 
 ## 💰 購入前にチェック
 

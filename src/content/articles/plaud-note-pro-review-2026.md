@@ -169,6 +169,7 @@ A: 精度・AI機能重視ならPLAUD NOTE Pro（ChatGPT-4o + 112言語）、日
 - [スマートウォッチ 比較 2026｜Apple Watch vs Galaxy Watch vs Garmin](/articles/smartwatch-comparison-2026/)
 
 - [AIボイスレコーダー 選び方ガイド 2026｜用途別・予算別おすすめを徹底解説](/articles/ai-voice-recorder-buying-guide-2026/)
+- [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
 ## 💰 購入前にチェック
 
 > PLAUD NOTE Pro の最新価格をAmazonで比較しましょう。タイムセールやクーポンで通常より安く買える場合があります。

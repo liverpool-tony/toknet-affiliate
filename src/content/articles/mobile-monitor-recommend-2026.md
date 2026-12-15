@@ -159,6 +159,7 @@ A: 非光沢（ノングレア）パネル + フリッカーフリー + ブル�
 - [AIグラス 比較 2026｜XREAL・Ray-Ban Meta・Even Realities 徹底レビュー](/articles/ai-glasses-comparison-2026/)
 
 - [モバイルモニター Switch 接続ガイド 2026](/articles/mobile-monitor-switch-guide-2026/)
+- [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
 ## 💰 購入前にチェック
 
 > 各モデルの最新価格をAmazonでまとめて比較しましょう。タイムセールやクーポンで通常より安く買える場合があります。

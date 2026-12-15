@@ -257,6 +257,7 @@ A: まずはNottaの無料プランでAI文字起こしを体験するのがお�
 - [InnAIO T10 レビュー｜140言語・0.5秒翻訳のAI翻訳デバイス検証](/articles/20260716-ニュース2026年07月16日snsで話題のinnaio-t10徹底レビュー/)
 - [スマートウォッチ 血圧測定 2026｜Apple Watch vs Galaxy Watch 比較](/articles/smartwatch-blood-pressure-2026/)
 - [AIグラス 選び方ガイド 2026](/articles/ai-glasses-buying-guide-2026/)
+- [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
 ## 💰 購入前にチェック
 
 > 各モデルの最新価格をAmazonでまとめて比較しましょう。タイムセールやクーポンで通常より安く買える場合があります。
