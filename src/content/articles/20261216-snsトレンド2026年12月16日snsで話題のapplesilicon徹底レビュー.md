@@ -7,6 +7,7 @@ tags: ["AppleSilicon", "Apple", "MacBook"]
 articleType: "review"
 aiAssisted: true
 draft: false
+noindex: true
 products: [{"name": "AppleSilicon", "amazonUrl": "https://www.amazon.co.jp/s?k=AppleSilicon&tag=toknet-22", "rating": null}, {"name": "Apple", "amazonUrl": "https://www.amazon.co.jp/s?k=Apple&tag=toknet-22", "rating": null}, {"name": "MacBook", "amazonUrl": "https://www.amazon.co.jp/s?k=MacBook&tag=toknet-22", "rating": null}]
 ---
 
