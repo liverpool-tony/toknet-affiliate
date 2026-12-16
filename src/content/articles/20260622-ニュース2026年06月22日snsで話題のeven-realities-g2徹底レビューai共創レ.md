@@ -46,7 +46,7 @@ x_searchのニュース記事2件から抽出されたトレンドキーワー�
 
 > ※Amazonアソシエイトリンクを含んでいます。
 
-- **Even Realities G2** — [Amazonで価格を見る](https://www.amazon.co.jp/s?k=Even%20Realities%20G2&tag=toknet-22)
+- **Even Realities G2** — [AmazonでEven Realities G2の価格を確認](https://www.amazon.co.jp/s?k=Even%20Realities%20G2&tag=toknet-22)
 
 
 ## Even Realities G2のメリット・デメリット
