@@ -258,6 +258,8 @@ A: まずはNottaの無料プランでAI文字起こしを体験するのがお�
 - [スマートウォッチ 血圧測定 2026｜Apple Watch vs Galaxy Watch 比較](/articles/smartwatch-blood-pressure-2026/)
 - [AIグラス 選び方ガイド 2026](/articles/ai-glasses-buying-guide-2026/)
 - [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
+- [ポケトーク S2 レビュー 2026｜134言語対応の実力を旅行で検証](/articles/pocketalk-s2-review-2026/)
+
 ## 💰 購入前にチェック
 
 > 各モデルの最新価格をAmazonでまとめて比較しましょう。タイムセールやクーポンで通常より安く買える場合があります。
