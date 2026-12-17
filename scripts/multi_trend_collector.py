@@ -375,7 +375,8 @@ def select_trend_topic(collected, used_cache=True, exclude_tags=None):
         # 抽象的なカテゴリ名
         'インフラ', 'Home', 'IoT', 'クラウド', 'ブロックチェーン',
         'スタートアップ', '投資', 'IPO', '決算', '業績', 'オープンソース',
-        'ゲーム',
+        'ゲーム', 'gaming', 'Gaming', 'ゲーミング',
+        # 2026-12-18: #gaming が汎用スタブ記事（自己申告0件）を生成したため追加
         # ソフトウェア/サービス名（商品レビューにならない）
         'Premiere', 'DaVinci', 'Codex', 'ソフト', 'Record', 'Replay', 'ハーバード',
         # 開発者向けサービス名（商品レビューにならない）
