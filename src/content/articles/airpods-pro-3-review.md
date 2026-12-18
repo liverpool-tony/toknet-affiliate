@@ -185,4 +185,3 @@ A: まずMサイズで試し、音漏れや装着感を確認してください�
 **関連記事**
 - [MacBook Air M3 15インチ 徹底レビュー](/articles/macbook-air-m3-review)
 - [Apple Studio Display レビュー](/articles/apple-studiodisplay-review)
-- [ワイヤレスイヤホン 選び方完全ガuide](/articles/wireless-earbuds-guide)

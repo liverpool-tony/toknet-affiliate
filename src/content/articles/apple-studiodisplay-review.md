@@ -182,4 +182,3 @@ A: 予算に余裕があれば、高さ調整スタンド（238,000円）を強�
 **関連記事**
 - [MacBook Air M3 15インチ 徹底レビュー](/articles/macbook-air-m3-review)
 - [AirPods Pro 第3世代 レビュー](/articles/airpods-pro-3-review)
-- [デスクトップ環境 最適化ガイド](/articles/desktop-setup-guide)

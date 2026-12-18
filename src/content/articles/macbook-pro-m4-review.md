@@ -134,4 +134,3 @@ A: 持ち運び重視なら14インチ、作業効率重視なら16インチが�
 **関連記事**
 - [MacBook Air M3 15インチ レビュー](/articles/macbook-air-m3-review/)
 - [ThinkPad X1 Carbon Gen 12 レビュー](/articles/thinkpad-x1-carbon-review/)
-- [ノートPC 選び方完全ガイド](/articles/laptop-buying-guide-2026/)

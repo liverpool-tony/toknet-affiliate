@@ -157,4 +157,3 @@ A: 4K解像度ではGPUが主なボトルネックとなるため、CPUの影響
 **関連記事**
 - [MacBook Air M3 15インチ 徹底レビュー](/articles/macbook-air-m3-review)
 - [AirPods Pro 第3世代 レビュー](/articles/airpods-pro-3-review)
-- [ゲーミングPC 組み方完全ガイド](/articles/gaming-pc-guide)
