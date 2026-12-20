@@ -2,13 +2,13 @@
 title: "低価格PC 購入ガイド 2026｜5万円以下で買えるおすすめモデルと選び方"
 description: "5万円以下で買える低価格PCを徹底解説。Core i3/Ryzen 3搭載モデル、Chromebook、ミニPCの3タイプを比較。用途別おすすめ構成と購入時の注意点を紹介します。"
 pubDate: 2026-07-23T08:20:00+09:00
-updatedDate: 2026-08-21T03:00:00+09:00
+updatedDate: 2026-12-20T23:40:00+09:00
 category: "laptop-pc"
 tags: ["低価格PC", "コスパ", "Chromebook", "ミニPC", "購入ガイド"]
 articleType: "guide"
 aiAssisted: true
 draft: false
-products: [{"name": "低価格ノートPC", "amazonUrl": "https://www.amazon.co.jp/s?k=ノートPC+5万円以下&tag=toknet-22", "rating": null}, {"name": "ミニPC", "amazonUrl": "https://www.amazon.co.jp/s?k=ミニPC+コスパ&tag=toknet-22", "rating": null}]
+products: [{"name": "Lenovo IdeaPad Slim 3", "amazonUrl": "https://www.amazon.co.jp/s?k=Lenovo+IdeaPad+Slim+3&tag=toknet-22", "rating": null}, {"name": "Beelink S12 Pro", "amazonUrl": "https://www.amazon.co.jp/s?k=Beelink+S12+Pro&tag=toknet-22", "rating": null}]
 ---
 > **結論**: 5万円以下で選ぶなら、**学生・事務作業・テレワークはLenovo IdeaPad Slim 3（4〜5万円）**、**Web閲覧・文書作成中心はAcer Chromebook 314（2.5〜3.5万円）**、**据え置きサブPCはBeelink S12 Pro（2.5〜3.5万円）**がおすすめ。予算4〜5万円なら「Core i3 / Ryzen 3 + メモリ8GB + SSD」のWindowsノートが外れません。タイプ別の詳細比較は[5万円以下PC 3タイプ比較](#5万円以下pc-3タイプ比較)へ。
 
@@ -136,8 +136,8 @@ A: 3〜4年落ちのビジネスPC（ThinkPad、Let's note等）はコスパ良�
 
 > 最新価格・在庫状況をAmazonで確認しましょう。タイムセールやクーポンで通常より安く買える場合があります。
 
-- **[👉 低価格ノートPC の最安値を確認する](https://www.amazon.co.jp/s?k=%E4%BD%8E%E4%BE%A1%E6%A0%BC%E3%83%8E%E3%83%BC%E3%83%88PC%202026&tag=toknet-22)**
-- **[👉 ミニPC の最安値を確認する](https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%8BPC%202026&tag=toknet-22)**
+- **[👉 Lenovo IdeaPad Slim 3 の最安値を確認する](https://www.amazon.co.jp/s?k=Lenovo+IdeaPad+Slim+3&tag=toknet-22)**
+- **[👉 Beelink S12 Pro の最安値を確認する](https://www.amazon.co.jp/s?k=Beelink+S12+Pro&tag=toknet-22)**
 
 > ※価格は変動します。購入時に必ず最新価格をご確認ください。
 
