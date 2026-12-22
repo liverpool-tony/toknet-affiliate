@@ -259,6 +259,7 @@ A: まずはNottaの無料プランでAI文字起こしを体験するのがお�
 - [AIグラス 選び方ガイド 2026](/articles/ai-glasses-buying-guide-2026/)
 - [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
 - [ポケトーク S2 レビュー 2026｜134言語対応の実力を旅行で検証](/articles/pocketalk-s2-review-2026/)
+- [スマートペンダント おすすめ 2026｜Limitless・Plaud 比較](/articles/20260630-ニュース2026年06月30日snsで話題のスマートペンダント徹底レビューai共創レビュー研究所/)
 
 ## 💰 購入前にチェック
 

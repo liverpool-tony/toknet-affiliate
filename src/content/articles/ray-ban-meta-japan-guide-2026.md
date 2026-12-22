@@ -184,6 +184,7 @@ A: Ray-Ban Metaは「オーディオ+AI+カメラ」のグラスで、ディス�
 - [NotePin おすすめ 2026｜スペック・価格・評判を比較](/articles/20260621-ニュース2026年06月21日snsで話題のnotepin徹底レビューai共創レビュー研究所/)
 - [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
 - [Metaグラス（Ray-Ban Meta）の実機レビュー](/articles/20260725-ニュース2026年07月25日snsで話題のmetaグラス徹底レビュー/)
+- [ARグラス おすすめ 2026｜XREAL・Ray-Ban Meta・Even G2 徹底比較](/articles/20260622-ニュース2026年06月22日snsで話題のarグラス徹底レビューai共創レビュー研究所/)
 
 ## 💰 購入前にチェック
 
