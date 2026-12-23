@@ -436,6 +436,11 @@ def select_trend_topic(collected, used_cache=True, exclude_tags=None):
         'メガバンク',
         # 非商品トピック
         'ミュトス',
+        # 2026-12-24: 'ドローン' 追加。製品カテゴリではあるが CATEGORY_MAP に drone が無く
+        # detect_correct_category() が laptop-pc へフォールバックし、Amazon リンクが
+        # 汎用 s?k=ドローン になる。かつ 2026-09-29 の同名記事（1,141字）が既に noindex 済みで
+        # 同型の汎用記事を再生産するだけになるため除外（大小+英語表記）
+        'ドローン', 'drone', 'Drone',
     }
 
     # キーワード頻度 + ソース数の多いものを優先

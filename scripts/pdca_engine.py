@@ -42,7 +42,7 @@ CATEGORY_KEYWORDS = {
     "camera": ["カメラ", "デジカメ", "ミラーレス", "一眼レフ", "GoPro", "インカメ", "レンズ",
                "Polaroid", "ポラロイド", "インスタント", "フィルム", "アクションカメラ"],
     "audio-headphones": ["ヘッドホン", "イヤホン", "スピーカー", "DAC", "アンプ", "ワイヤレス",
-                          "ノイズキャンセリング", "オープンイヤー", "TWS", "AirPods", "earbuds"],
+                          "ノイズキャンセリング", "オープンイヤー", "TWS", "AirPods", "earbuds", "Bose"],
     "smart-home": ["スマートホーム", "IoT", "スマートスピーカー", "Alexa", "Google Home",
                     "HomePod", "HomeView", "センサー", "Roku", "FireTV", "Chromecast", "AppleTV", "ストリーミング"],
     "home-appliances": ["家電", "洗濯機", "冷蔵庫", "掃除機", "ルンバ", "ダイソン", "炊飯器",
