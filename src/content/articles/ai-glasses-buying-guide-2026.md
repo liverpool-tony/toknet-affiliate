@@ -225,6 +225,7 @@ A: 用途次第ですが、「とりあえず試したい」ならRokid Max 2（
 - [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
 - [AIグラス おすすめ 2026｜XREAL・Ray-Ban Meta・Even G2 比較](/articles/20260621-ニュース2026年06月21日snsで話題のグラス徹底レビューai共創レビュー研究所/)
 - [Even Realities G2 レビュー 2026｜HUD特化AIグラスの実力](/articles/20260621-ニュース2026年06月21日snsで話題のeven徹底レビューai共創レビュー研究所/)
+- [Metaグラス（Ray-Ban Meta）レビュー 2026｜AIカメラ・音声操作の実力](/articles/20260725-ニュース2026年07月25日snsで話題のmetaグラス徹底レビュー/)
 
 ## 💰 購入前にチェック
 
