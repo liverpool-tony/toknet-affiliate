@@ -160,6 +160,7 @@ A: 非光沢（ノングレア）パネル + フリッカーフリー + ブル�
 
 - [モバイルモニター Switch 接続ガイド 2026](/articles/mobile-monitor-switch-guide-2026/)
 - [AIガジェット用モバイルバッテリー おすすめ 2026｜小型軽量・PD対応の選び方](/articles/mobile-battery-ai-gadget-guide-2026/)
+- [Nintendo Switch 2 レビュー](/articles/nintendo-switch-2-review/)
 ## 💰 購入前にチェック
 
 > 各モデルの最新価格をAmazonでまとめて比較しましょう。タイムセールやクーポンで通常より安く買える場合があります。
