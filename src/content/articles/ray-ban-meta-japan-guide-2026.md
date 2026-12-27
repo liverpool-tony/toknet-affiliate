@@ -1,6 +1,6 @@
 ---
 title: "Ray-Ban Meta 日本 購入ガイド 2026｜価格・機能・使い方を徹底解説"
-description: "Ray-Ban Meta（レイバン メタ）の日本での購入方法・価格・機能を徹底解説。Wayfarer/Headlinerの2モデル比較、Meta AIの使い方、カメラ性能、バッテリー持ちを実機ベースで検証。並行輸入vs国内正規品の違いも。"
+description: "Ray-Ban Meta（レイバン メタ）の日本での購入方法・価格・機能を解説。Wayfarer/Headliner比較、Meta AIの使い方、カメラ性能、バッテリー持ちを公式スペックとレビューで整理。並行輸入vs国内正規品の違いも。"
 pubDate: 2026-07-23T00:30:00+09:00
 updatedDate: 2026-08-03T02:30:00+09:00
 category: "wearable"
