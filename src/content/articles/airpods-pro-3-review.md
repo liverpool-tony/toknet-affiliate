@@ -1,6 +1,6 @@
 ---
 title: "AirPods Pro 第3世代 レビュー：進化したノイズキャンセリング"
-description: "AirPods Pro第3世代の徹底レビュー。空間オーディオ、ノイズキャンセリング、快適性を実際の使用で検証。"
+description: "AirPods Pro第3世代を徹底レビュー。H2チップのアクティブノイズキャンセリングとパーソナライズド空間オーディオ、片耳5.3gの装着感、ケース込み最大30時間のバッテリーを実使用で検証。iPhoneユーザーが選ぶ理由と注意点も解説。"
 pubDate: 2026-06-11
 category: "audio-headphones"
 tags: ["Apple", "AirPods Pro", "ワイヤレスイヤホン", "ノイズキャンセリング"]

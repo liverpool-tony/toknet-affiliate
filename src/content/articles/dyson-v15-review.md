@@ -1,6 +1,6 @@
 ---
 title: "Dyson V15 Detect 徹底レビュー：吸引力と可視化技術を検証"
-description: "Dyson V15 Detectの徹底レビュー。レーザー可視化技術、吸引力、バッテリー持続時間を実際の掃除で検証。"
+description: "Dyson V15 Detectを徹底レビュー。230AWの吸引力とホコリが見えるレーザーノズル、パーティクルセンサーの数値表示、最大60分のバッテリーを実掃除で検証。2.61kgの重量や価格など購入前の注意点も解説します。"
 pubDate: 2026-06-11
 category: "home-appliances"
 tags: ["Dyson", "V15", "コードレス掃除機", "家電"]
