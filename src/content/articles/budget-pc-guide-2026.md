@@ -54,6 +54,7 @@ products: [{"name": "Lenovo IdeaPad Slim 3", "amazonUrl": "https://www.amazon.co
 
 ### 事務作業・学生（4〜5万円）
 - **Windows ノートPC**（Core i3 + 8GB + SSD 256GB）
+- 具体的な機種は [Lenovo IdeaPad Slim 3](https://www.amazon.co.jp/s?k=Lenovo+IdeaPad+Slim+3&tag=toknet-22) が定番
 - Word・Excel・PowerPointが快適に動く
 - オンライン授業・ビデオ会議も問題なし
 - 14インチ以上で画面が見やすいモデルを選ぶ

@@ -72,6 +72,8 @@ Ray-Ban Meta（レイバン メタ）は、Meta（旧Facebook）とEssilorLuxott
 
 **選び方のポイント**: 顔幅が広い方はWayfarer 54mm、標準〜小顔の方はWayfarer 50mmかHeadlinerがフィットします。Ray-Ban公式ストアではバーチャル試着も可能です。
 
+型が決まったら、[Ray-Ban Meta Wayfarer](https://www.amazon.co.jp/s?k=Ray-Ban%20Meta%20Wayfarer%202026&tag=toknet-22) で現在の価格・在庫を確認できます。
+
 ## Meta AIの使い方
 
 ### 基本操作
