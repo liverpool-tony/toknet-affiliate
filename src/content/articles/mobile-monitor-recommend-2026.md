@@ -1,6 +1,6 @@
 ---
 title: "モバイルモニター おすすめ 2026｜1万円台で買えるコスパ最強5選"
-description: "モバイルモニターのおすすめを1万円台のコスパ最強5選で比較。1位はArzopa 15.6型FHD（¥11,000〜）、4K画質はUPERFECT（¥18,000〜）、タッチ対応はcocopar（¥16,000〜）。Switch/PS5接続。選び方ポイント付き。"
+description: "モバイルモニターのおすすめ5選を比較。1位はArzopa 15.6型FHD（¥11,000〜）、4KならUPERFECT（¥18,000〜）、タッチ対応はcocopar（¥16,000〜）。Switch/PS5接続と選び方も解説します。"
 pubDate: 2026-07-23T23:35:00+09:00
 updatedDate: 2026-08-23
 category: "monitors"

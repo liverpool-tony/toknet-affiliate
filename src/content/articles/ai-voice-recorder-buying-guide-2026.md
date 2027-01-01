@@ -1,6 +1,6 @@
 ---
 title: "AIボイスレコーダー 選び方ガイド 2026｜用途別・予算別おすすめを徹底解説"
-description: "AIボイスレコーダーの選び方を用途別・予算別に徹底解説。PLAUD NOTE Pro・Notta・Plaud NotePin Sなど主要モデルを比較。文字起こし精度・AI要約・バッテリー・価格帯の違いが一目でわかる。会議・取材・語学学習に最適な1台が見つかる選び方ガイド。"
+description: "AIボイスレコーダーの選び方を用途別・予算別に比較。PLAUD NOTE Pro・Notta・Plaud NotePin Sの文字起こし精度・AI要約・価格帯の違いを整理し、会議・取材・語学学習に合う1台の基準を解説します。"
 pubDate: 2026-07-24T01:00:00+09:00
 updatedDate: 2026-08-23
 category: "wearable"

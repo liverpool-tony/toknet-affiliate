@@ -1,6 +1,6 @@
 ---
 title: "Even Realities G2 徹底レビュー 2026｜重量35g・バッテリー8時間の実測"
-description: "Even Realities G2（Even G2）を徹底レビュー。HUD表示の視認性、ナビ精度、バッテリー8時間の実測値、重量35gの装着感を検証。XREAL One Pro・Ray-Ban Metaとの比較表付き。AIグラス選びの決定版。"
+description: "Even Realities G2（Even G2）をレビュー。HUD表示の視認性、ナビ精度、8時間バッテリーの実測値、重量35gの装着感を検証。XREAL One Pro・Ray-Ban Metaとの比較表付き。"
 pubDate: 2026-06-22T07:03:35+09:00
 updatedDate: 2026-09-23T02:30:00+09:00
 category: "wearable"
